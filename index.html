@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Date Plan</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="heart">
+            <span>&hearts;</span> For You
+        </div>
+        <div class="music">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="icon icon-tabler icons-tabler-outline icon-tabler-music">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M3 17a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />
+                <path d="M13 17a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />
+                <path d="M9 17v-13h10v13" />
+                <path d="M9 8h10" />
+            </svg> Romantic Mode
+        </div>
+    </header>
+
+    <main>
+        <section class="page1">
+            <h1>Will you go on a date with me? 💖</h1>
+            <p>I promise good food, good vibes and zero awkwardness.</p>
+            <div class="lines">
+                <span class="line"></span> <span class="red">&hearts;</span><span class="line"></span>
+            </div>
+            <div class="button">
+                <button class="yes">YES ❤️</button>
+                <button class="no">NO 😅</button>
+            </div>
+        </section>
+
+        <section class="page2 hidden">
+            <h2>YAYYYYY ❤️</h2>
+
+            <div class="lines">
+                <span class="line"></span>
+                <span class="red">♥</span>
+                <span class="line"></span>
+            </div>
+
+            <h3>Where should we go?</h3>
+
+            <div class="places">
+
+                <div class="card" id="dominos">
+                    <div class="emoji">🍕</div>
+                    <h4>Domino's</h4>
+                    <p>Pizza & More</p>
+                </div>
+
+                <div class="card" id="burger">
+                    <div class="emoji">🍔</div>
+                    <h4>Burger King</h4>
+                    <p>Burgers & Fries</p>
+                </div>
+
+                <div class="card" id="cafe">
+                    <div class="emoji">☕</div>
+                    <h4>Cafe</h4>
+                    <p>Coffee Date</p>
+                </div>
+
+                <div class="card" id="choice">
+                    <div class="emoji">🎁</div>
+                    <h4>Surprise Me</h4>
+                    <p>You Choose</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="page3 hidden">
+
+
+            <div class="menu-items">
+            </div>
+
+        </section>
+    </main>
+
+    <audio id="bgMusic" loop>
+        <source src="./perfect.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="./index.js"></script>
+</body>
+
+</html>
